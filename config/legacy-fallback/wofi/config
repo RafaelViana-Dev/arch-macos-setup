@@ -1,0 +1,8 @@
+width=520
+height=360
+show=drun
+prompt=Buscar aplicativos...
+allow_images=true
+image_size=24
+insensitive=true
+no_actions=true

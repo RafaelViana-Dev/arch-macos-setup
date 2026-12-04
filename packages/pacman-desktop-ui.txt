@@ -1,0 +1,78 @@
+# Pacotes oficiais do Arch Linux para a interface gráfica (Hyprland + MacShell + SDDM Astronaut + GTK/Qt macOS)
+# Hardware-agnóstico: pode ser instalado em qualquer PC com Arch Linux.
+
+# Compositor Wayland e ecossistema Hyprland
+hyprland
+hypridle
+hyprlock
+hyprpicker
+hyprsunset
+xdg-desktop-portal
+xdg-desktop-portal-hyprland
+xdg-desktop-portal-gtk
+xdg-utils
+polkit-kde-agent
+
+# Shell estilo macOS (Quickshell + shaders Liquid Glass + wallpaper + clipboard + captura)
+quickshell
+qt6-shadertools
+qt6-5compat
+qt6-graphs
+qt6-svg
+qt6-multimedia-ffmpeg
+qt6-virtualkeyboard
+qt6-wayland
+qt5-wayland
+awww
+cliphist
+wl-clipboard
+grim
+slurp
+wf-recorder
+brightnessctl
+wtype
+zenity
+
+# Tematização GTK/Qt6/KDE e utilitários gráficos
+qt6ct
+kvantum
+nwg-look
+breeze
+imagemagick
+jq
+sassc
+python-pillow
+inotify-tools
+
+# Tela de login (SDDM + suporte ao sddm-astronaut-theme)
+sddm
+
+# Terminal e gerenciador de arquivos principais
+kitty
+dolphin
+
+# Fontes (UI + Monospace Nerd Font + Emojis)
+inter-font
+ttf-jetbrains-mono-nerd
+noto-fonts
+noto-fonts-emoji
+ttf-liberation
+gnu-free-fonts
+terminus-font
+
+# Áudio (PipeWire), Rede, Bluetooth e Energia
+pipewire
+pipewire-alsa
+pipewire-jack
+pipewire-pulse
+wireplumber
+gst-plugin-pipewire
+networkmanager
+network-manager-applet
+bluez
+bluez-utils
+power-profiles-daemon
+
+# Utilitários X11/Wayland auxiliares (fallback / compatibilidade)
+xorg-xrandr
+xsel

@@ -1,0 +1,21 @@
+# Aplicativos, ferramentas de desenvolvimento e utilitários do usuário (repositórios oficiais Arch)
+base-devel
+git
+wget
+vim
+nano
+fastfetch
+htop
+firefox
+flatpak
+gparted
+feh
+smartmontools
+timeshift
+cronie
+zram-generator
+cups
+cups-pk-helper
+ghostscript
+system-config-printer
+alacritty

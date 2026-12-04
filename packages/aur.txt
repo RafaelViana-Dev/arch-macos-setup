@@ -1,0 +1,3 @@
+brave-bin
+visual-studio-code-bin
+yay

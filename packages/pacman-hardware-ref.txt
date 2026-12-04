@@ -1,0 +1,23 @@
+# APENAS REFERÊNCIA — Pacotes específicos do hardware/disco do computador original (Intel + Btrfs + GRUB).
+# NÃO instale cegamente em outro computador! Adapte ao hardware de destino:
+#
+# - CPU Intel: intel-ucode  |  CPU AMD: amd-ucode
+# - GPU Intel: vulkan-intel intel-media-driver libva-intel-driver (ou mesa)
+# - GPU AMD:   mesa vulkan-radeon libva-mesa-driver
+# - GPU NVIDIA: nvidia-open (ou nvidia-dkms) + configuração Wayland/Hyprland para NVIDIA
+# - Áudio moderno Intel/AMD notebooks: sof-firmware
+# - Filesystem Btrfs: btrfs-progs grub-btrfs (só se o novo PC usar Btrfs + GRUB)
+
+linux
+linux-firmware
+intel-ucode
+vulkan-intel
+intel-media-driver
+libva-intel-driver
+libvpl
+vpl-gpu-rt
+sof-firmware
+btrfs-progs
+grub
+grub-btrfs
+efibootmgr

@@ -1,0 +1,4 @@
+export QS_ICON_THEME=MacOS-Like-Dark
+export QT_QPA_PLATFORMTHEME=qt6ct
+export LANG=pt_BR.UTF-8
+export LANGUAGE=pt_BR:pt

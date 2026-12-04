@@ -1,0 +1,5 @@
+#!/bin/sh
+# macshell-installer: opens the MacShell graphical installer (it runs $HOME/.local/share/macshell/bin/macshell-install)
+export MACSHELL_INSTALL_SH="$HOME/.local/share/macshell/bin/macshell-install"
+export MACSHELL_FROM_DIR="/tmp/shell-inspect/MacShell"
+exec qs -p "$HOME/.local/share/macshell/MacInstaller" "$@"

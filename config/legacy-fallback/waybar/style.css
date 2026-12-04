@@ -1,0 +1,48 @@
+* {
+  font-family: "JetBrainsMono Nerd Font", sans-serif;
+  font-size: 13px;
+  border: none;
+}
+
+window#waybar {
+  background: rgba(17, 17, 27, 0.75);
+  color: #cdd6f4;
+}
+
+#workspaces button {
+  padding: 0 8px;
+  color: #a6adc8;
+}
+
+#workspaces button.active {
+  color: #89b4fa;
+  border-bottom: 2px solid #89b4fa;
+}
+
+#clock, #battery, #cpu, #memory, #network, #pulseaudio, #tray,
+#temperature, #backlight, #mpd, #idle_inhibitor, #power-profiles-daemon, #custom-power {
+  padding: 0 10px;
+  margin: 4px 3px;
+  background: rgba(49, 50, 68, 0.7);
+  border-radius: 8px;
+}
+
+menu {
+  background-color: rgba(17, 17, 27, 0.92);
+  color: #cdd6f4;
+  border: 2px solid #89b4fa;
+  border-radius: 12px;
+  padding: 6px;
+  font-family: "JetBrainsMono Nerd Font", sans-serif;
+  font-size: 13px;
+}
+
+menuitem {
+  padding: 6px 12px;
+  border-radius: 8px;
+}
+
+menuitem:hover {
+  background-color: #313244;
+  color: #89b4fa;
+}
